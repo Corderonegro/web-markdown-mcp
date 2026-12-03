@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Corderonegro/web-markdown-mcp",
+  "description": "Convert any URL into clean LLM-ready Markdown and structured links via x402 on Base.",
+  "repository": {
+    "url": "https://github.com/Corderonegro/web-markdown-mcp",
+    "source": "github",
+    "id": "1482590848"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "web-markdown-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Your API key for the service",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true,
+          "name": "YOUR_API_KEY"
+        }
+      ]
+    }
+  ]
+}
