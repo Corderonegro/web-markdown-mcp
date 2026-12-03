@@ -1,0 +1,24 @@
+{
+  "name": "web-markdown-mcp",
+  "version": "1.0.0",
+  "description": "Convert any URL into clean LLM-ready Markdown and structured links via x402 on Base.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "io.github.Corderonegro/web-markdown-mcp",
+  "bin": {
+    "web-markdown-mcp": "./index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@x402/evm": "^2.33.0",
+    "@x402/fetch": "^2.33.0",
+    "viem": "^2.58.8",
+    "zod": "^4.6.7"
+  }
+}
